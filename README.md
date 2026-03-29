@@ -24,5 +24,5 @@ The `auto_heal.sh` script acts as a lightweight orchestration layer:
 ## 🚀 Quick Start
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Deola-max/Docker-Self-Healing-System.git](https://github.com/Deola-max/Docker-Self-Healing-System.git)
+   git clone https://github.com/Deola-max/Deola-max.git
    cd Docker-Self-Healing-System
